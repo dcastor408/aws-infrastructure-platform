@@ -1,0 +1,8 @@
+aws_region   = "us-east-1"
+project_name = "aws-platform"
+owner        = "your-name"
+key_name     = "your-key-pair-name"
+db_name      = "appdb"
+db_username  = "admin"
+db_password  = "ChangeMe123!"
+alert_email  = "you@example.com"
